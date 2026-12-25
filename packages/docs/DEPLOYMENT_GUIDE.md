@@ -432,6 +432,6 @@ export default function handler(req, res) {
 - [Next.js Documentation](https://nextjs.org/docs)
 - [Vercel Deployment Docs](https://vercel.com/docs)
 - [Celo Developer Resources](https://docs.celo.org)
-- [Community Support](https://discord.com/invite/celo)
+- [Community Support](https://chat.celo.org)
 
 This guide ensures your Farcaster Miniapp is deployed securely, performs well, and provides an excellent user experience across all devices.
